@@ -23,23 +23,22 @@ include 'includes/header.php';
                     
                     <div class="mb-3">
                         <label class="form-label fw-bold">Nome do Equipamento</label>
-                        <input type="text" name="nome_equip" class="form-control" placeholder="Ex: Projetor Epson X41" required>
+                        <input type="text" name="nome_equip" class="form-control"  required>
                     </div>
 
                     <div class="mb-3">
                         <label class="form-label fw-bold">Descrição / Especificações</label>
-                        <textarea name="desc_equip" class="form-control" rows="4" placeholder="Detalhes técnicos, cabos inclusos, etc."></textarea>
+                        <textarea name="desc_equip" class="form-control" rows="4" ></textarea>
                     </div>
 
                     <div class="mb-4">
                         <label class="form-label fw-bold">Foto do Equipamento</label>
                         <input type="file" name="foto_equip" class="form-control" accept="image/*">
-                        <div class="form-text">Formatos aceitos: JPG, PNG. Tamanho ideal: 800x600px.</div>
                     </div>
 
                     <div class="d-grid gap-2">
-                        <button type="submit" class="btn btn-success btn-lg">Salvar Equipamento</button>
-                        <a href="lista_equip.php" class="btn btn-link text-muted">Cancelar e Voltar</a>
+                        <button type="submit" class="btn btn-primary btn-lg shadow-sm">Salvar Equipamento</button>
+                        <a href="lista_equip.php" class="btn btn-primary btn-lg shadow-sm">Voltar</a>
                     </div>
                 </form>
 

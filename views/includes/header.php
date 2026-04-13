@@ -26,10 +26,10 @@
 
                 <?php if (isset($_SESSION['user_type']) && $_SESSION['user_type'] == 'dire'): ?>
                     <li class="nav-item border-start ms-lg-2 ps-lg-3">
-                        <a class="nav-link text-warning" href="cadastro_equip.php">Adicionar Equipamento</a>
+                        <a class="nav-link" href="cadastro_equip.php">Adicionar Equipamento</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link text-warning" href="cadastro_usu.php">Adicionar Usuário</a>
+                        <a class="nav-link" href="cadastro_usu.php">Adicionar Usuário</a>
                     </li>
                 <?php endif; ?>
             </ul>

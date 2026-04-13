@@ -21,7 +21,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         // Opcional: Atualizar o status do equipamento para 'ndisp' (não disponível)
         $conn->query("UPDATE equipment SET equip_status = 'ndisp' WHERE equip_id = $equip_id");
         
-        header("Location: ../views/minhas_reservas.php?status=sucesso");
+        header("Location: ../views/lista_reserva.php?status=sucesso");
     } else {
         echo "Erro ao reservar: " . $stmt->error;
     }

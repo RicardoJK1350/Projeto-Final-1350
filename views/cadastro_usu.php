@@ -14,7 +14,7 @@ include 'includes/header.php';
 <div class="row justify-content-center">
     <div class="col-md-8 col-lg-5">
         <div class="card shadow-sm border-0">
-            <div class="card-header bg-primary text-white p-3 text-center">
+            <div class="card-header bg-dark text-white p-3 text-center">
                 <h4 class="mb-0 h5"><i class="bi bi-person-plus"></i> Novo Usuário</h4>
             </div>
             
@@ -23,32 +23,31 @@ include 'includes/header.php';
                     
                     <div class="mb-3">
                         <label class="form-label fw-bold">Nome Completo</label>
-                        <input type="text" name="name" class="form-control" placeholder="Ex: Prof. João Silva" required>
+                        <input type="text" name="name" class="form-control" required>
                     </div>
 
                     <div class="mb-3">
-                        <label class="form-label fw-bold">E-mail (Login)</label>
-                        <input type="email" name="email" class="form-control" placeholder="joao@escola.com" required>
+                        <label class="form-label fw-bold">E-mail</label>
+                        <input type="email" name="email" class="form-control" required>
                     </div>
 
                     <div class="mb-3">
                         <label class="form-label fw-bold">Senha Inicial</label>
-                        <input type="password" name="password" class="form-control" placeholder="Mínimo 6 caracteres" required>
+                        <input type="password" name="password" class="form-control" required>
                     </div>
 
                     <div class="mb-4">
-                        <label class="form-label fw-bold">Tipo de Acesso</label>
+                        <label class="form-label fw-bold">Tipo de Usuário</label>
                         <select name="user_type" class="form-select" required>
-                            <option value="" selected disabled>Selecione o nível...</option>
-                            <option value="prof">Professor (Apenas Reservar)</option>
-                            <option value="dire">Diretoria (Admin Total)</option>
+                            <option value="" selected disabled>Selecione o nível</option>
+                            <option value="prof">Professor (Usuário)</option>
+                            <option value="dire">Diretoria (Admin)</option>
                         </select>
-                        <div class="form-text">Cuidado ao atribuir acesso de Diretoria.</div>
                     </div>
 
                     <div class="d-grid gap-2">
                         <button type="submit" class="btn btn-primary btn-lg shadow-sm">Criar Conta</button>
-                        <a href="lista_equip.php" class="btn btn-link text-muted">Voltar</a>
+                        <a href="lista_equip.php" class="btn btn-primary btn-lg shadow-sm">Voltar</a>
                     </div>
                 </form>
 
